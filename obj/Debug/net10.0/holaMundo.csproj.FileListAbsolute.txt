@@ -1,0 +1,14 @@
+/Users/user/holaMundo/bin/Debug/net10.0/holaMundo
+/Users/user/holaMundo/bin/Debug/net10.0/holaMundo.deps.json
+/Users/user/holaMundo/bin/Debug/net10.0/holaMundo.runtimeconfig.json
+/Users/user/holaMundo/bin/Debug/net10.0/holaMundo.dll
+/Users/user/holaMundo/bin/Debug/net10.0/holaMundo.pdb
+/Users/user/holaMundo/obj/Debug/net10.0/holaMundo.GeneratedMSBuildEditorConfig.editorconfig
+/Users/user/holaMundo/obj/Debug/net10.0/holaMundo.AssemblyInfoInputs.cache
+/Users/user/holaMundo/obj/Debug/net10.0/holaMundo.AssemblyInfo.cs
+/Users/user/holaMundo/obj/Debug/net10.0/holaMundo.csproj.CoreCompileInputs.cache
+/Users/user/holaMundo/obj/Debug/net10.0/holaMundo.dll
+/Users/user/holaMundo/obj/Debug/net10.0/refint/holaMundo.dll
+/Users/user/holaMundo/obj/Debug/net10.0/holaMundo.pdb
+/Users/user/holaMundo/obj/Debug/net10.0/holaMundo.genruntimeconfig.cache
+/Users/user/holaMundo/obj/Debug/net10.0/ref/holaMundo.dll
